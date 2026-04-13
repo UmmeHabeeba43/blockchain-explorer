@@ -57,7 +57,7 @@
                                     <td>{{ tx.amount }}</td>
                                     <td>{{ tx.fee if 'fee' in tx else 0 }}</td>
                                 </tr>
-                                {% endform %}
+                                {% endfor %}
                             </tbody>
                         </table>
                     {% else %}

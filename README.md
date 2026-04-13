@@ -1,72 +1,137 @@
-# Blockchain Explorer Application
+# 🚀 My Blockchain Explorer Application
 
-This is the enhanced source code for a custom blockchain application complete with an interactive Web UI, wallet tracking, and transaction validations with fees.
+This project is a **custom-built Blockchain Explorer Web Application** developed using **Python and Flask**. It simulates core blockchain functionalities such as block creation, transaction handling, mining, and wallet balance tracking, all through an interactive web interface.
 
-## Recent Enhancements
+---
 
-* **Web UI Dashboard:** An interactive Web UI built with Flask and Bootstrap 5 to view blocks and mempool.
-* **Wallet Balances:** Tracks wallet balances dynamically while factoring in pending and confirmed transactions.
-* **Transaction Validation:** Rejects outgoing transactions if the sender has insufficient funds.
-* **Mining & Fees:** Transactions now support fees (`fee`). Miners are rewarded with the block base reward **plus** all transaction fees inside the mined block.
+## 🔥 Key Features
 
-## Installation
+* 🌐 **Interactive Web UI**
+  Built using Flask and Bootstrap to visualize blockchain data in real-time.
 
-1. Make sure [Python 3.6+](https://www.python.org/downloads/) is installed. 
-2. Install [pipenv](https://github.com/kennethreitz/pipenv). 
+* 🔗 **Blockchain Simulation**
+  Implements block creation, hashing, and chain validation.
+
+* 💰 **Wallet Balance Tracking**
+  Dynamically calculates balances using both confirmed and pending transactions.
+
+* ✅ **Transaction Validation (Enhanced)**
+
+  * Prevents transactions with insufficient balance
+  * Rejects invalid amounts (≤ 0)
+  * Restricts large transactions (limit applied)
+
+* ⛏ **Mining System (Improved)**
+
+  * Increased mining reward
+  * Includes transaction fees
+  * Enhanced proof-of-work difficulty
+
+* ⚡ **Real-Time Transaction Pool**
+  Displays pending transactions before they are added to a block.
+
+---
+
+## 🛠️ Technologies Used
+
+* Python
+* Flask
+* HTML, CSS (Bootstrap)
+* REST APIs
+* SHA-256 Hashing
+
+---
+
+## 📦 Installation & Setup
+
+### 1. Install Python
+
+Ensure Python 3.6+ is installed:
+https://www.python.org/downloads/
+
+---
+
+### 2. Clone the Repository
+
+```bash
+git clone https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
+cd blockchain-project
+```
+
+---
+
+### 3. Install Dependencies
+
+```bash
+pip install flask
+```
+
+---
+
+### 4. Run the Application
+
+```bash
+python blockchain.py
+```
+
+---
+
+### 5. Open in Browser
+
+Go to:
 
 ```
-$ pip install pipenv 
-```
-3. Install requirements  
-```
-$ pipenv install 
-``` 
-
-4. Run the server:
-    * `$ pipenv run python blockchain.py` 
-    * `$ pipenv run python blockchain.py -p 5001`
-    * `$ pipenv run python blockchain.py --port 5002`
-
-5. **Access the Web UI**: Once the application is running, open your web browser and navigate to exactly what port the application is running on (e.g. `http://localhost:5000` or `http://localhost:5001`). You can view the chain, check your balance, submit transactions with fees, and trigger the block mining directly from the browser!
-    
-## Docker
-
-Another option for running this blockchain program is to use Docker.  Follow the instructions below to create a local Docker container:
-
-1. Clone this repository
-2. Build the docker container
-
-```
-$ docker build -t blockchain .
+http://localhost:5000
 ```
 
-3. Run the container
+---
 
-```
-$ docker run --rm -p 80:5000 blockchain
-```
+## 🧠 How It Works
 
-4. To add more instances, vary the public port number before the colon:
+1. Users create transactions between wallets
+2. Transactions are stored in a pending pool
+3. Mining validates transactions and adds them to a block
+4. Each block is linked using cryptographic hashing
+5. The chain grows securely with each mined block
 
-```
-$ docker run --rm -p 81:5000 blockchain
-$ docker run --rm -p 82:5000 blockchain
-$ docker run --rm -p 83:5000 blockchain
-```
+---
 
-## Installation (C# Implementation)
+## ✨ My Enhancements
 
-1. Install a free copy of Visual Studio IDE (Community Edition):
-https://www.visualstudio.com/vs/
+Compared to the base project, I implemented:
 
-2. Once installed, open the solution file (BlockChain.sln) using the File > Open > Project/Solution menu options within Visual Studio.
+* ✔ Transaction validation rules (amount, fee, limits)
+* ✔ Increased mining reward system
+* ✔ Improved proof-of-work difficulty
+* ✔ Better error handling and messages
+* ✔ Debug logs for block creation
 
-3. From within the "Solution Explorer", right click the BlockChain.Console project and select the "Set As Startup Project" option.
+---
 
-4. Click the "Start" button, or hit F5 to run. The program executes in a console window, and is controlled via HTTP with the same commands as the Python version.
+## 📸 Features to Try
 
+* Send a transaction
+* Mine a block
+* Check wallet balance
+* View blockchain data
 
-## Contributing
+---
 
-Contributions are welcome! Please feel free to submit a Pull Request.
+## 🚀 Future Improvements
 
+* User authentication system
+* Transaction history filtering
+* Advanced UI improvements
+* Deployment on cloud
+
+---
+
+## 👩‍💻 Author
+
+**Umme Habeeba**
+
+---
+
+## 📌 Note
+
+This project is for **educational purposes** and demonstrates the core concepts of blockchain in a simplified manner.
